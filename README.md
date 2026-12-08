@@ -21,7 +21,7 @@ Most of my work comes from [42]([https://www.42network.org/]), where I've been f
 ### Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nasm,c,cpp,py,js,ts,react,nextjs,nodejs,sql,git,docker,kubernetes,cloudflare,linux,arch,bash" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,react,nextjs,nodejs,mysql,git,docker,kubernetes,cloudflare,linux,arch,bash" />
 </p>
 
 ### Currently
